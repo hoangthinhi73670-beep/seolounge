@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "ahrefs-vs-semrush-2026",
+    "title": "Ahrefs vs Semrush: Which SEO Tool Earns Its Price?",
+    "date": "2026-12-08",
+    "category": "seo-tool-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "ahrefs",
+      "semrush",
+      "seo tools",
+      "comparison"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Alex Heeder",
+    "featuredImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxkYXRhJTIwYW5hbHl0aWNzJTIwY2hhcnRzJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTc0MDl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The two SEO heavyweight subscriptions compared honestly: data quality, feature overlap, the things only one of them does well, and who should buy which.",
+    "content": "# Ahrefs vs Semrush: Which SEO Tool Earns Its Price?\n\nBoth tools cost real money, both are excellent, and both sales pages will tell you they're the only one you need. After running both on the same client accounts, here's the honest split.\n\n## The Head-to-Head\n\n| Capability | Ahrefs | Semrush |\n|---|---|---|\n| Backlink index | Deeper, fresher | Very good |\n| Keyword data (volume/difficulty) | Cleaner, more conservative | Larger database, noisier estimates |\n| Rank tracking | Excellent | Excellent |\n| Site auditing | Focused, actionable | Broader, more overwhelming |\n| Content tools | Keyword explorer only | Full content workflow (briefs, grading) |\n| PPC / paid data | None | Included, and genuinely useful |\n| Local SEO | Minimal | Real features |\n\n## What Actually Decides It\n\n**Buy Ahrefs if your work is link-driven.** Off-page analysis, link prospecting, competitor backlink teardowns — Ahrefs' index is the industry reference, and its tools are built around that spine. The Site Explorer is the cleanest competitive-research instrument in the field.\n\n**Buy Semrush if your work is campaign-shaped.** One client, everything in one place: keyword research through content briefs through rank tracking through PPC overlap. Agencies running multi-channel work pay for breadth, and Semrush is the breadth.\n\n## The Honest Overlap\n\nFor a solo site owner or freelancer doing straightforward SEO: **either tool alone covers ~85% of the other.** The differences that matter are at the specialist edges. Which means the real decision is workflow fit — trial both for a month (both offer free/money-back paths) and notice which interface you stop fighting.\n\n## The Frugal Alternative Nobody Mentions\n\nFor a single website under 50 pages: Ahrefs' free Webmaster Tools + Google Search Console + one month of a paid tool a few times a year (audit, research, plan, cancel) covers most of the recurring-subscription value at a tenth of the annual cost. The subscription model charges for continuous access; most site owners need bursts, not streams.\n\n## Verdict\n\nLink specialist or solo practitioner who values clean data: Ahrefs. Agency or multi-channel marketer: Semrush. Everyone else: alternate trial months and your own Search Console data, which remains the only SEO dataset that is ground truth rather than an estimate of it.\n\n---\n\n*Cover photo: Photo by Luke Chesser on Unsplash*",
+    "rating": 4.5,
+    "price": "from £99/mo",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "keyword-research-beginners-5-step",
+    "title": "Keyword Research for Beginners: A 5-Step Method",
+    "date": "2026-12-09",
+    "category": "seo-guides",
     "tags": [
-      "buying-guide",
+      "keyword research",
+      "seo",
       "beginner",
-      "example"
+      "tutorial"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Alex Heeder",
+    "featuredImage": "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxkYXRhJTIwYW5hbHl0aWNzJTIwY2hhcnRzJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTc0MDl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The keyword research method that works on real websites: start from what you already rank for, steal honestly from competitors, and finish with a page-per-intent plan.",
+    "content": "# Keyword Research for Beginners: A 5-Step Method\n\nMost keyword research tutorials start with a tool and end with a spreadsheet of numbers nobody acts on. This method starts with your own data and ends with pages you can write this week.\n\n## Step 1: Mine What You Already Rank For\n\nSearch Console → Performance → filter queries where you appear **positions 8–25**. These are the keywords Google already half-believes you deserve — pushing an existing page from position 14 to 6 is the cheapest SEO win that exists. List them. This is your priority zero.\n\n## Step 2: Steal Honestly From Competators\n\nType your main topic into Google. Take the top five real competitors (ignore marketplaces and dictionaries) and run them through any backlink/keyword tool:\n\n- Keywords they rank for that you don't — the gap list\n- Pages of theirs that earn traffic from five-plus distinct queries — those are topics worth doing properly\n\n## Step 3: Grade Intent Before Volume\n\nFor every candidate keyword, ask what Google is actually rewarding:\n\n| Query type | What ranks | Your response |\n|---|---|---|\n| \"best / review / vs\" | comparison articles | a genuinely comparative article |\n| \"how to / guide\" | tutorials | a genuinely complete tutorial |\n| \"buy / price / near me\" | product & local pages | product page — not a blog post |\n| Brand names | the brand | skip; you won't beat them |\n\nHigh volume + wrong intent for your site = zero traffic regardless of effort. Intent filters harder than volume.\n\n## Step 4: Cluster Into Pages\n\nGroup queries that can be answered by **one page** (\"best running shoes\" + \"best running shoes 2026\" + \"what are the best running shoes\" = one article). The mistake beginners make: one page per keyword. Google rewards coverage, not fragmentation.\n\nOne cluster = one planned page, primary query + the 5–10 variants it inherits.\n\n## Step 5: The Realistic Priority Score\n\nRank your planned pages by: **(existing position > 10) first, then business relevance, then volume, then difficulty last.** Volume impresses spreadsheets; relevance and existing traction build actual traffic.\n\n## Then Stop Researching\n\nBeginners over-research because research feels like progress. Twenty well-chosen clusters, executed as honest pages over two months, beats two hundred clusters in a spreadsheet forever. Pick the first three clusters tonight. The research is done — the writing is the work.\n\n---\n\n*Cover photo: Photo by path digital on Unsplash*",
+    "rating": 4.4,
     "pinned": false
   }
 ]
