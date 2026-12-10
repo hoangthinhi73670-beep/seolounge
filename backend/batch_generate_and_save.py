@@ -93,11 +93,10 @@ class BatchArticleSaver:
 
         # RSS源配置（策略1 的素材来源）
         self.rss_sources = [
-            'https://www.theverge.com/rss/index.xml',
-            'https://www.wired.com/feed/rss',
-            'https://techcrunch.com/feed/',
-            'https://www.cnet.com/rss/news/',
-            'https://www.engadget.com/rss.xml'
+            'https://searchenginejournal.com/feed/',
+            'https://ahrefs.com/blog/feed/',
+            'https://moz.com/blog/feed/',
+            'https://neilpatel.com/blog/feed/'
         ]
 
     # ------------------------------------------------------------------
