@@ -33,5 +33,27 @@
       "serp features guide",
       "google ranking tips"
     ]
+  },
+  {
+    "slug": "local-seo-guides",
+    "name": "Local SEO Guides",
+    "keywords": [
+      "local seo guide",
+      "google business profile guide",
+      "local citations guide",
+      "local keyword research",
+      "local seo for small business"
+    ]
+  },
+  {
+    "slug": "ecommerce-seo",
+    "name": "E-commerce SEO",
+    "keywords": [
+      "ecommerce seo guide",
+      "product page seo",
+      "category page seo guide",
+      "ecommerce technical seo",
+      "shopify seo tips"
+    ]
   }
 ]

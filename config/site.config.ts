@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'algorithm-updates',
       description: 'Algorithm & Ranking articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Local SEO Guides',
+      slug: 'local-seo-guides',
+      description: 'Local SEO Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'E-commerce SEO',
+      slug: 'ecommerce-seo',
+      description: 'E-commerce SEO articles and buying advice',
+    },
   ],
 };
 
