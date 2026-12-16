@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["free tools", "seo", "review"]
 rating: 4.4
 price: "£0"
-featuredImage: "https://images.unsplash.com/photo-1686061594183-8c864f508b00?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzZWFyY2glMjBlbmdpbmUlMjBvcHRpbWl6YXRpb258ZW58MHwwfHx8MTc5NjkxODk2OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-tool-reviews/seed_0cb16e5861.jpg"
 ---
 
 # The Free SEO Tool Stack: Everything You Need at £0

@@ -6,7 +6,7 @@ category: "seo-guides"
 author: "Alex Heeder"
 date: "2026-12-05"
 tags: ["technical seo", "crawling", "indexing"]
-featuredImage: "https://images.unsplash.com/photo-1787839227786-17f3149942a5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxzZWFyY2glMjBlbmdpbmUlMjBvcHRpbWl6YXRpb258ZW58MHwwfHx8MTc5NjkxODk2OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-guides/seed_45fb5cd15d.jpg"
 ---
 
 # Technical SEO Basics: The Five Things That Actually Break

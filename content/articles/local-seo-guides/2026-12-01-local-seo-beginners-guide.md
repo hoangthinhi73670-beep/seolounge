@@ -6,7 +6,7 @@ category: "local-seo-guides"
 author: "Alex Heeder"
 date: "2026-12-01"
 tags: ["local seo", "google business profile", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1548345680-f5475ea5df84?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxnb29nbGUlMjBtYXBzJTIwbG9jYWwlMjBidXNpbmVzc3xlbnwwfDB8fHwxNzk2OTIxOTM2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/local-seo-guides/seed_a186ceed6d.jpg"
 ---
 
 # Local SEO: The Complete Beginner's Guide

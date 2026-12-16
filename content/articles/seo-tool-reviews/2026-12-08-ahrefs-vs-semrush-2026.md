@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["ahrefs", "semrush", "seo tools", "comparison"]
 rating: 4.5
 price: "from £99/mo"
-featuredImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxkYXRhJTIwYW5hbHl0aWNzJTIwY2hhcnRzJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTc0MDl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-tool-reviews/seed_7d823b3871.jpg"
 pinned: true
 ---
 

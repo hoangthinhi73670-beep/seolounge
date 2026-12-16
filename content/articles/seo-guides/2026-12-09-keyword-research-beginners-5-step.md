@@ -7,7 +7,7 @@ author: "Alex Heeder"
 date: "2026-12-09"
 tags: ["keyword research", "seo", "beginner", "tutorial"]
 rating: 4.4
-featuredImage: "https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxkYXRhJTIwYW5hbHl0aWNzJTIwY2hhcnRzJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTc0MDl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-guides/seed_168513b3ca.jpg"
 ---
 
 # Keyword Research for Beginners: A 5-Step Method

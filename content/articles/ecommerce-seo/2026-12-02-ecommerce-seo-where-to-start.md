@@ -6,7 +6,7 @@ category: "ecommerce-seo"
 author: "Alex Heeder"
 date: "2026-12-02"
 tags: ["ecommerce", "seo", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1555371363-27a37f8e8c46?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxnb29nbGUlMjBtYXBzJTIwbG9jYWwlMjBidXNpbmVzc3xlbnwwfDB8fHwxNzk2OTIxOTM2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/ecommerce-seo/seed_9c457fe42c.jpg"
 ---
 
 # E-commerce SEO: Where to Start

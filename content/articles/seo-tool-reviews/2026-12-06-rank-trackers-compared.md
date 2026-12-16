@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["rank tracking", "tools", "review"]
 rating: 4.0
 price: "from £0"
-featuredImage: "https://images.unsplash.com/photo-1593437955835-fc8c51725430?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxzZWFyY2glMjBlbmdpbmUlMjBvcHRpbWl6YXRpb258ZW58MHwwfHx8MTc5NjkxODk2OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-tool-reviews/seed_4bb45c97ce.jpg"
 ---
 
 # Rank Trackers Compared: Worth the Subscription?

@@ -6,7 +6,7 @@ category: "seo-guides"
 author: "Alex Heeder"
 date: "2026-12-03"
 tags: ["on-page", "seo", "checklist", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzZWFyY2glMjBlbmdpbmUlMjBvcHRpbWl6YXRpb258ZW58MHwwfHx8MTc5NjkxODk2OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/seo-guides/seed_cfdccf9cbf.jpg"
 ---
 
 # The On-Page SEO Checklist That Still Works in 2026
