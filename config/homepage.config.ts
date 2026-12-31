@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["seo-tool","review"],
-    guides: ["seo","guide","algorithm"],
+    destinations: ["seo-tool-review","comparison"],
+    guides: ["guide","local-seo","ecommerce"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Rank Higher, Work Smarter',
-    heroFallbackDescription: 'SEO guides and tool reviews without the snake oil.',
-    heroCtaText: 'Read The Guide',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from SEO Lounge.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'SERP',
-    featuredTitle: 'Essential Reading',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Tools',
-    destinationsTitle: 'SEO Tool Reviews',
-    destinationsSubtitle: 'The tools behind the rankings, compared',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Tool Comparisons tested side by side, priced honestly',
 
-    guidesEyebrow: 'Learn',
-    guidesTitle: 'SEO Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest SEO Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Indexing',
-    emptyStateDescription: 'New guides are being indexed — back shortly.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'The SERP Brief',
-    newsletterDescription: 'Guides and tool reviews, no snake oil',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

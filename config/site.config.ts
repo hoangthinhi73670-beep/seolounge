@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'SEO Tool Reviews',
       slug: 'seo-tool-reviews',
-      description: 'SEO Tool Reviews articles and buying advice',
+      description: 'SEO tools reviewed against their monthly fee',
     },
     {
       id: 'category-2',
-      name: 'SEO Guides',
-      slug: 'seo-guides',
-      description: 'SEO Guides articles and buying advice',
+      name: 'Tool Comparisons',
+      slug: 'seo-tool-comparisons',
+      description: 'SEO stacks compared feature by feature',
     },
     {
       id: 'category-3',
-      name: 'Algorithm & Ranking',
-      slug: 'algorithm-updates',
-      description: 'Algorithm & Ranking articles and buying advice',
+      name: 'SEO Guides',
+      slug: 'seo-guides',
+      description: 'Ranking fundamentals without the snake oil',
     },
     {
       id: 'category-4',
       name: 'Local SEO Guides',
       slug: 'local-seo-guides',
-      description: 'Local SEO Guides articles and buying advice',
+      description: 'Local visibility for real businesses',
     },
     {
       id: 'category-5',
-      name: 'E-commerce SEO',
+      name: 'Ecommerce SEO',
       slug: 'ecommerce-seo',
-      description: 'E-commerce SEO articles and buying advice',
+      description: 'Category and product pages that rank',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
