@@ -10,6 +10,7 @@
 import os
 import sys
 import re
+import random
 from dotenv import load_dotenv
 
 if sys.platform == 'win32':
@@ -25,6 +26,30 @@ from smart_image_finder import SmartImageFinder
 
 PLACEHOLDER = '/images/placeholder-cover.svg'
 ARTICLES_DIR = os.path.join(REPO_ROOT, 'content', 'articles')
+
+
+def pick_stock_image(finder, category_slug, articles_dir=None):
+    """库存图复用（不依赖图源 API，无限流）：扫本站文章的 R2 图，优先同分类，无则全站
+    注：R2 桶为多站共享（key 无站前缀），故从本站 frontmatter 取图保证行业相关性"""
+    urls = []
+    base = articles_dir or ARTICLES_DIR
+    for root, _dirs, files in os.walk(base):
+        for name in files:
+            if not name.endswith('.md'):
+                continue
+            try:
+                with open(os.path.join(root, name), 'r', encoding='utf-8') as f:
+                    head = f.read(3000)
+            except OSError:
+                continue
+            m = re.search(r'^featuredImage:\s*"?((?:https?://|/)[^"\n]+)"?$', head, re.MULTILINE)
+            if m and 'img.theweeklyfind' in m.group(1):
+                urls.append((os.path.basename(root), m.group(1)))
+    if not urls:
+        return None
+    same_cat = [u for c, u in urls if c == category_slug]
+    pool = same_cat if same_cat else [u for _, u in urls]
+    return random.choice(pool)
 
 
 def main():
