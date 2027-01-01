@@ -1,5 +1,5 @@
 ---
-title: "The On-Page SEO Checklist That Still Works in 2026"
+title: "The On-Page SEO Checklist That Still Works"
 slug: "on-page-seo-checklist-2026"
 excerpt: "On-page SEO without the folklore: the twelve checks that survive every algorithm update — title patterns, internal links, and the intent-match test."
 category: "seo-guides"
